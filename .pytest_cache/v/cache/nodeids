@@ -1,6 +1,0 @@
-[
-  "test_engine.py::test_weather_evaluation_clear",
-  "test_engine.py::test_weather_evaluation_combined",
-  "test_engine.py::test_weather_evaluation_heat",
-  "test_engine.py::test_weather_evaluation_rain"
-]
